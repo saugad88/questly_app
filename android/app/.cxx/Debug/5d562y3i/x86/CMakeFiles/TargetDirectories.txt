@@ -1,0 +1,2 @@
+/Users/admin/Downloads/nextbigthing/questly/android/app/.cxx/Debug/5d562y3i/x86/CMakeFiles/edit_cache.dir
+/Users/admin/Downloads/nextbigthing/questly/android/app/.cxx/Debug/5d562y3i/x86/CMakeFiles/rebuild_cache.dir
